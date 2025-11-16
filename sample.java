@@ -21,7 +21,7 @@ public class WebpageDownloader {
             // Read each line from the stream and write it to the file
             String line;
             while ((line = reader.readLine()) != null) {
-iuh                writer.write(line);
+                writer.write(line);
                 writer.newLine(); // Add a new line for better formatting
             }
 
