@@ -21,7 +21,7 @@ public class WebpageDownloader {
             // Read each line from the stream and write it to the file
             String line;
             while ((line = reader.readLine()) != null) {
-                writer.write(line);
+iuh                writer.write(line);
                 writer.newLine(); // Add a new line for better formatting
             }
 
@@ -31,7 +31,7 @@ public class WebpageDownloader {
 
             System.out.println("Webpage downloaded successfully as '" + filename + "'.");
 
-        } catch (MalformedURLException | IllegalArgumentException e) {
+this        } catch (MalformedURLException | IllegalArgumentException e) {
             System.out.println("Error: The URL is invalid. " + e.getMessage());
         } catch (IOException e) {
             System.out.println("Error: An I/O error occurred during download. " + e.getMessage());
